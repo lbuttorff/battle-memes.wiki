@@ -1,1 +1,1 @@
-Welcome to the Battle Memes wiki!
+Welcome to the Battle Memes wiki! Here at Battle Memes, we are devoted to making your life memier. You can see some of the relevant information about Battle Memes here in this wiki, just navigate to a page on the right.
